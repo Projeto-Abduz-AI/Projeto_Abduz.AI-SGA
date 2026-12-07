@@ -484,6 +484,7 @@ Etapa 03 — Backlog. Todas as histórias são propostas para validação. Os co
 <a id="us-010"></a>
 ## US-010 — Validar autonomia de ida e retorno
 
+
 **Hierarquia:** EPIC-002 → FEAT-004 → US-010.
 **História:** Como Gestor, quero verificar a autonomia para todo o percurso, para planejar uma missão com retorno ao Estacionamento Alien.
 
