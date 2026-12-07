@@ -1,3 +1,11 @@
+# Nomes dos integrantes do projeto
+- Richard Souza Chaves
+- Rafael Lima Dorsa
+- Luís Henrique Ribeiro Barrile
+- Gabriel Otavio Da Silva Rodrigues
+- Vinicius Walter Schimit
+- Victor Favarin
+
 # Abduz.AI — Sistema de Gestão de Abduções Alienígenas
 
 Trabalho acadêmico de Engenharia de Software — FATEC Sorocaba. Documentação consolidada e planejamento inicial, atualizados em **22/10/2026**.
